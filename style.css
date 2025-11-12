@@ -679,159 +679,243 @@ footer p {
    MEDIAQUERIES 
    ============================================================================================================== */
 
+/* TABLETS (768px - 1024px) */
 @media (max-width: 1024px) {
-main {
-  flex-direction: column;
-}
+  main {
+    flex-direction: column;
+    padding: 15px;
+  }
   
-aside {
-  width: 100%;
-  order: 2;
-}
+  aside {
+    width: 100%;
+    order: 2;
+    position: relative;
+    top: 0;
+    margin-top: 20px;
+  }
   
-.section_articulos {
-  width: 100%;
-  order: 1;
-}
+  .section_articulos {
+    width: 100%;
+    order: 1;
+  }
   
-/* imagenes mas chicas */
-.obra, .obra2, .obra3, .obra4, .obra5 {
-  width: 70%;
-  margin: 15px auto;
-}
-}
-
-@media (max-width: 800px) {
+  /* Imágenes */
+  .obra, .obra2, .obra3, .obra4, .obra5 {
+    width: 60%;
+    margin: 15px auto;
+  }
   
-/* quitar floats y centrar imagenes */
-.obra,
-.obra2,
-.obra3,
-.obra4,
-.obra5,
-#dali,
-#vangogh {
-  width: 100%;
-  float: none;
-  display: block;
-  margin: 15px auto;
-}
-
-/* foto de perfil sin float */
-.foto_perfil_1 {
-  float: none;
-  display: block;
-  margin: 0 auto 15px;
-}
-
-/* reducir tamaños de fuente */
-article h1 {
-  font-size: 24px;
-}
-
-article h2 {
-  font-size: 20px;
-}
-
-nav.menu_principal h1 {
-  font-size: 40px;
-}
-
-nav ul li a {
-  font-size: 20px;
-}
-
-nav ul li a:hover {
-  font-size: 24px;
-}
-
-/* padding de artículos */
-article {
-  padding: 15px;
-  font-size: 16px;
-}
-
-/* centrar botones */
-article ul {
-  justify-content: center;
-}
-
-/* layout en columna */
-main {
-  flex-direction: column;
-  padding: 10px;
-}
-
-/* aside abajo */
-aside {
-  order: 2;
-  width: 100%;
-  margin-top: 20px;
-  position: relative;
-  top: 0;
-}
-
-/* articulos primero */
-.section_articulos {
-  order: 1;
-  width: 100%;
-}
+  /* Galería grid responsive */
+  .galeria, .galeria2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 16px;
+    padding: 15px;
+    max-width: 100%;
+  }
   
-/* galeria responsive */
-.galeria {
-  padding: 10px;
-}
-  
-.obra_galeria h3 {
-  font-size: 18px;
-}
-  
-/* footer responsive */
-footer img {
-  width: 40px;
-}
-  
-blockquote {
-  font-size: 18px;
-}
-
-.contenido-contacto {
-  grid-template-columns: 1fr;
-  gap: 40px;
-}
-  
-.fila-formulario {
-  grid-template-columns: 1fr;
-  gap: 20px;
-}
-  
-.grupo-formulario.mitad {
-  margin-bottom: 20px;
+  .imagenes_artistas {
+    width: 100%;
+    max-width: 400px;
   }
 }
 
+/* MÓVILES (hasta 768px) */
+@media (max-width: 768px) {
+  
+  /* Layout */
+  main {
+    flex-direction: column;
+    padding: 10px;
+  }
+  
+  aside {
+    order: 2;
+    width: 100%;
+    margin-top: 20px;
+    position: relative;
+    top: 0;
+  }
+  
+  .section_articulos {
+    order: 1;
+    width: 100%;
+  }
+  
+  /* Header y navegación */
+  nav.menu_principal h1 {
+    font-size: 40px;
+  }
+  
+  nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  nav ul li a {
+    font-size: 20px;
+  }
+  
+  nav ul li a:hover {
+    font-size: 24px;
+  }
+  
+  /* Imágenes sin float y centradas */
+  .obra,
+  .obra2,
+  .obra3,
+  .obra4,
+  .obra5,
+  #dali,
+  #vangogh {
+    width: 100%;
+    float: none;
+    display: block;
+    margin: 15px auto;
+  }
+  
+  .imagenes_artistas {
+    width: 100%;
+    max-width: 100%;
+  }
+  
+  .foto_perfil_1 {
+    float: none;
+    display: block;
+    margin: 0 auto 15px;
+  }
+  
+  /* Artículos */
+  article {
+    padding: 15px;
+    font-size: 16px;
+  }
+  
+  article h1 {
+    font-size: 24px;
+  }
+  
+  article h2 {
+    font-size: 20px;
+  }
+  
+  article ul {
+    justify-content: center;
+  }
+  
+  /* Galería */
+  .galeria, .galeria2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 12px;
+    padding: 10px;
+    max-width: 100%;
+  }
+  
+  .obra_galeria h3 {
+    font-size: 18px;
+  }
+  
+  .obra_galeria p {
+    font-size: 16px;
+  }
+  
+  /* Contacto */
+  .contenedor-contacto h2 {
+    font-size: 2rem;
+  }
+  
+  .contenido-contacto {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  
+  .fila-formulario {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  
+  .grupo-formulario.mitad {
+    margin-bottom: 20px;
+  }
+  
+  .info-contacto {
+    font-size: 20px;
+  }
+  
+  .texto-intro, .seccion-info p {
+    font-size: 18px;
+  }
+  
+  /* Footer */
+  footer img {
+    width: 40px;
+  }
+  
+  blockquote {
+    font-size: 18px;
+  }
+}
+
+/* MÓVILES PEQUEÑOS (hasta 480px) */
 @media (max-width: 480px) {
-nav.menu_principal h1 {
-  font-size: 32px;
-}
   
-nav ul {
-  flex-direction: column;
-  gap: 10px;
-}
+  /* Header */
+  nav.menu_principal h1 {
+    font-size: 32px;
+  }
   
-nav ul li a {
-  font-size: 18px;
-}
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+  }
   
-aside h2 {
-  font-size: 2rem;
-}
+  nav ul li a {
+    font-size: 18px;
+  }
   
-.button {
-  font-size: 12px;
-  padding: 6px 10px;
-}
+  nav ul li a:hover {
+    font-size: 22px;
+  }
+  
+  /* Aside */
+  aside h2 {
+    font-size: 1.5rem;
+  }
+  
+  /* Botones */
+  .button {
+    font-size: 12px;
+    padding: 6px 10px;
+  }
+  
+  /* Galería móvil */
+  .galeria, .galeria2 {
+    grid-template-columns: 1fr;
+    padding: 10px;
+  }
+  
+  /* Contacto */
+  .contenedor-contacto h2 {
+    font-size: 1.5rem;
+  }
+  
+  .info-contacto {
+    font-size: 16px;
+  }
+  
+  .texto-intro, .seccion-info p {
+    font-size: 16px;
+  }
+  
+  /* Footer */
+  blockquote {
+    font-size: 16px;
+  }
+  
+  footer p {
+    font-size: 14px;
+  }
 }
 
 /* ==============================================================================================================
